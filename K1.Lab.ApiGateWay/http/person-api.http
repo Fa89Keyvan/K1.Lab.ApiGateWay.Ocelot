@@ -1,0 +1,20 @@
+﻿### get person by personId
+GET {{BaseAddress}}/person-api/api/v1/person/5f1d00d4-edc6-48b0-ae20-af29c0bf3779
+
+### create new person
+POST {{BaseAddress}}/person-api/api/v1/person
+Content-Type: application/json
+
+{
+  "firstName":"Keyvan",
+  "lastName":"Fathabadi"
+}
+
+### update person
+PUT {{BaseAddress}}/person-api/api/v1/person/5f1d00d4-edc6-48b0-ae20-af29c0bf3779
+Content-Type: application/json
+
+{
+  "firstName":"K1",
+  "lastName":"Fa"
+}
